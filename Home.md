@@ -1,0 +1,20 @@
+# パッケージ構成
+
+## config
+## controller
+## dto
+* RepositoryクラスとMapperクラスを仲介するクラス
+* @Dataのアノテーションを付与する
+## entity
+* RepositoryクラスとMapperクラスを仲介するクラス
+* @Data、@Builderのアノテーションを付与する
+## enumuration
+## exception
+## helper
+## mapper
+## model
+* ControllerクラスとServiceクラス、ServiceクラスとRepositoryクラスを仲介するクラス
+* @Value、@Builderのアノテーションを付与する
+* Null許容しないプロパティには、@NonNullのアノテーションを付与する
+## repository
+## service
