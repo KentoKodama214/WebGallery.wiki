@@ -5,7 +5,3 @@
 ## entity
 * RepositoryクラスとMapperクラスを仲介するクラス
 * @Data、@Builderのアノテーションを付与する
-## model
-* ControllerクラスとServiceクラス、ServiceクラスとRepositoryクラスを仲介するクラス
-* @Value、@Builderのアノテーションを付与する
-* Null許容しないプロパティには、@NonNullのアノテーションを付与する
