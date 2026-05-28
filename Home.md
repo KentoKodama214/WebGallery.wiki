@@ -1,4 +1,1 @@
-# パッケージ構成
-## dto
-* RepositoryクラスとMapperクラスを仲介するクラス
-* @Dataのアノテーションを付与する
+README.md や CLAUDE.md、doc配下のドキュメントを参照してください。
